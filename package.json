@@ -1,0 +1,31 @@
+{
+  "name": "nextjs-drizzle-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "@auth/drizzle-adapter": "^1.7.0",
+    "bcryptjs": "^2.4.3",
+    "drizzle-orm": "^0.36.0",
+    "next": "^14.2.0",
+    "next-auth": "^5.0.0-beta.25",
+    "pg": "^8.13.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.11.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "drizzle-kit": "^0.28.0",
+    "typescript": "^5.4.0"
+  }
+}
